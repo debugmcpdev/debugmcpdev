@@ -1,16 +1,14 @@
-## Hi there 👋
+# debugmcpdev
 
-<!--
-**debugmcpdev/debugmcpdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![passportsign verified](https://passportsign.dev/badge/debugmcpdev.svg)](https://passportsign.dev/verify/debugmcpdev)
 
-Here are some ideas to get you started:
+Dev/ops account for the [debugmcp](https://github.com/debugmcp) projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+The badge above is a passport-attested zero-knowledge proof that a
+human holding a valid passport was in control of this account at
+binding time, published on the public
+[Sigstore Rekor transparency log](https://docs.sigstore.dev/logging/overview/).
+This account is bound with the same passport as
+[@cynarlab](https://github.com/cynarlab) - the linkage is public by
+design. Verify either binding yourself with
+[passportsign](https://github.com/debugmcp/passportsign).
